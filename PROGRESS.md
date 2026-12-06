@@ -3,7 +3,7 @@
 | Date | Problem | Topic | Difficulty | Status | Time Taken |
 | --- | --- | --- | --- | --- | --- |
 | 06/12 | Two Sum | Arrays | Easy | ✅ Solved | __ min |
-| | Reverse String | Strings | Easy | Pending | |
+| 06/12 | Reverse String | Strings | Easy | ✅ Solved | __ min |
 | | Valid Anagram | Strings | Easy | Pending | |
 | | Best Time to Buy and Sell Stock | Arrays | Easy | Pending | |
 | | Longest Common Prefix | Strings | Easy | Pending | |
