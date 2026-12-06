@@ -4,7 +4,7 @@
 | --- | --- | --- | --- | --- | --- |
 | 06/12 | Two Sum | Arrays | Easy | ✅ Solved | __ min |
 | 06/12 | Reverse String | Strings | Easy | ✅ Solved | __ min |
-| | Valid Anagram | Strings | Easy | Pending | |
+| 06/12 | Valid Anagram | Strings | Easy | ✅ Solved | __ min |
 | | Best Time to Buy and Sell Stock | Arrays | Easy | Pending | |
 | | Longest Common Prefix | Strings | Easy | Pending | |
 | | Binary Search | Searching | Easy | Pending | |
