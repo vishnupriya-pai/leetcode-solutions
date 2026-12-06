@@ -2,7 +2,7 @@
 
 | Date | Problem | Topic | Difficulty | Status | Time Taken |
 | --- | --- | --- | --- | --- | --- |
-| | Two Sum | Arrays | Easy | Pending | |
+| 06/12 | Two Sum | Arrays | Easy | ✅ Solved | __ min |
 | | Reverse String | Strings | Easy | Pending | |
 | | Valid Anagram | Strings | Easy | Pending | |
 | | Best Time to Buy and Sell Stock | Arrays | Easy | Pending | |
