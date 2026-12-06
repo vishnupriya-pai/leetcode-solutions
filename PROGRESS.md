@@ -7,7 +7,7 @@
 | 06/12 | Valid Anagram | Strings | Easy | ✅ Solved | __ min |
 | 06/12 | Best Time to Buy and Sell Stock | Arrays | Easy | ✅ Solved | __ min |
 | 06/12 | Longest Common Prefix | Strings | Easy | ✅ Solved | __ min |
-| | Binary Search | Searching | Easy | Pending | |
+| 06/12 | Binary Search | Searching | Easy | ✅ Solved | __ min |
 | | Move Zeroes | Arrays | Easy | Pending | |
 | | Valid Parentheses | Stacks | Easy | Pending | |
 | | Reverse Linked List | Linked Lists | Easy | Pending | |
