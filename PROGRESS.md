@@ -9,5 +9,5 @@
 | 06/12 | Longest Common Prefix | Strings | Easy | ✅ Solved | __ min |
 | 06/12 | Binary Search | Searching | Easy | ✅ Solved | __ min |
 | 06/12 | Move Zeroes | Arrays | Easy | ✅ Solved | __ min |
-| | Valid Parentheses | Stacks | Easy | Pending | |
+| 06/12 | Valid Parentheses | Stacks | Easy | ✅ Solved | __ min |
 | | Reverse Linked List | Linked Lists | Easy | Pending | |
